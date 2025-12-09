@@ -23,6 +23,7 @@ def get_user_choice():
     
     user_input = input("Enter your choice (1-5 or name): ").lower().strip()
     
+    
     while True:
         if user_input.isdigit() and 1 <= int(user_input) <= 5:
             return choices[int(user_input) - 1]
